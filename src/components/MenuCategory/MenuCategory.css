@@ -1,0 +1,32 @@
+.list-styles {
+  list-style: none;
+}
+
+.button {
+  padding: 12px 24px;
+  border: 2px solid #ddd;
+  background-color: #fff;
+  color: #333;
+  cursor: pointer;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+.button:hover {
+  background-color: #f8f9fa;
+  border-color: #007bff;
+}
+
+.active-tab-btn {
+  background-color: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+.active-tab-btn:hover {
+  background-color: #0056b3;
+  border-color: #0056b3;
+}
